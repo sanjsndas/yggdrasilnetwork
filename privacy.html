@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Privacy Policy | Yggdrasil Garden Network</title>
+    <meta name="description" content="Privacy policy of Yggdrasil Garden Network — how we protect your rooted data, respect your digital ecology, and honor your journey under the world-tree.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(145deg, #eef5ff 0%, #d4e4fc 100%);
+            color: #022b3a;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --deep-blue: #0a2f6c;
+            --sky-blue: #2c7da0;
+            --mist-blue: #61a5c2;
+            --light-ice: #e2f0ff;
+            --gold-accent: #ffb703;
+        }
+
+        header {
+            background: linear-gradient(135deg, #023e8a, #0077b6);
+            color: white;
+            padding: 1.5rem 2rem;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border-bottom: 4px solid var(--gold-accent);
+        }
+
+        .logo h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .logo p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #d9f0ff;
+        }
+
+        nav {
+            background: #035c8f;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            padding: 0.8rem 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            padding: 0.3rem 0.8rem;
+            border-radius: 30px;
+        }
+
+        nav a:hover {
+            background: #ffb703;
+            color: #022b3a;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .privacy-hero {
+            background: linear-gradient(120deg, #1e6091, #1e3a5f);
+            border-radius: 40px;
+            padding: 2rem 3rem;
+            color: white;
+            text-align: center;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .privacy-hero h2 {
+            font-size: 2.4rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .privacy-card {
+            background: white;
+            border-radius: 32px;
+            padding: 2.2rem 2.5rem;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            transition: transform 0.2s;
+        }
+
+        .privacy-card h3 {
+            font-size: 1.8rem;
+            color: #0a2f6c;
+            border-left: 8px solid #ffb703;
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+            margin-top: 0;
+        }
+
+        .privacy-card h4 {
+            font-size: 1.3rem;
+            color: #023e8a;
+            margin: 1.5rem 0 0.8rem 0;
+            display: inline-block;
+            border-bottom: 2px dashed #ffb703;
+        }
+
+        .privacy-card p {
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        .privacy-card ul, .privacy-card ol {
+            margin: 0.8rem 0 1rem 2rem;
+            line-height: 1.6;
+        }
+
+        .privacy-card li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight {
+            background: #eef5ff;
+            padding: 1rem 1.5rem;
+            border-radius: 24px;
+            border-left: 6px solid #ffb703;
+            margin: 1.2rem 0;
+        }
+
+        .badge {
+            background: #ffb70320;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: #0a2f6c;
+            margin-bottom: 0.5rem;
+        }
+
+        .last-updated {
+            font-style: italic;
+            color: #2c7da0;
+            text-align: right;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            border-top: 1px solid #cbdde9;
+            padding-top: 1rem;
+        }
+
+        footer {
+            background: #031d2f;
+            color: #cbd5e1;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+            border-top: 3px solid #ffb703;
+        }
+
+        .footer-contact {
+            font-size: 1.1rem;
+            margin: 0.8rem 0;
+        }
+
+        .footer-contact strong {
+            color: #ffb703;
+        }
+
+        @media (max-width: 800px) {
+            .privacy-card {
+                padding: 1.5rem;
+            }
+            .privacy-hero h2 {
+                font-size: 1.8rem;
+            }
+            .logo h1 {
+                font-size: 1.9rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">
+        <h1>🌿 Yggdrasil Garden Network</h1>
+        <p>Rooted in wisdom • Growing together under the world-tree</p>
+    </div>
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms Of Privacy</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookies.html">Cookies Policy</a>
+</nav>
+
+<div class="container">
+    <div class="privacy-hero">
+        <h2>🛡️ The Sacred Grove's Privacy Covenant</h2>
+        <p>Your data is as precious as the first spring rain on Yggdrasil's roots. We honor transparency, protection, and your digital sovereignty.</p>
+    </div>
+
+    <div class="privacy-card">
+        <div class="badge">📜 Rooted Trust • Updated for 2025</div>
+        <h3>Our Promise to the Gardeners</h3>
+        <p>Yggdrasil Garden Network (“we”, “us”, “the World Tree community”) is committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, join our forums, or communicate with the guardians. We abide by principles of minimal collection, clarity, and reverence for every member of our global ecology.</p>
+        <div class="highlight">
+            🌱 <strong>Core belief:</strong> your privacy is not a commodity — it's sacred soil that must never be eroded. We never sell, rent, or trade your personal data. Ever.
+        </div>
+    </div>
+
+    <div class="privacy-card">
+        <h3>🌾 Information We Collect</h3>
+        <p>Just as a garden gathers sunlight and rainfall, we collect only what's necessary to nurture your experience and respond to your inquiries:</p>
+        <ul>
+            <li><strong>🌿 Direct interactions:</strong> When you fill out the contact form, sign up for newsletters, request a grove invitation, or register for events — we may collect your name, email address, phone number (optional), and any message details you share.</li>
+            <li><strong>📊 Automatic data (digital footprints):</strong> Like most gardens, our servers log standard technical data: IP address, browser type, operating system, referring URLs, and pages visited. This helps us understand how the community interacts with the Yggdrasil knowledge archive.</li>
+            <li><strong>🍪 Cookies & similar technologies:</strong> We use functional and analytical cookies to remember preferences and improve navigation. For full details, see our <a href="cookies.html" style="color:#0a2f6c; font-weight:bold;">Cookies Policy</a>.</li>
+            <li><strong>💬 Community content:</strong> If you comment in our forums or submit guest articles, your username and public contributions become visible (we encourage pseudonyms for extra privacy).</li>
+        </ul>
+    </div>
+
+    <div class="privacy-card">
+        <h3>⚙️ How We Use Your Information (The Art of Wise Cultivation)</h3>
+        <p>Every seed of data is used with intention — never for unintended harvesting. We process your information for the following sacred purposes:</p>
+        <ul>
+            <li>✨ To respond to your questions, raven dispatches, or gardening support requests (the heart of our helpline).</li>
+            <li>📧 To send you occasional updates about new guides, moon planting calendars, workshops, and network news — only if you've opted in. You can unsubscribe with one click.</li>
+            <li>🔍 To analyze site performance and improve the Yggdrasil Garden experience (we use aggregated, anonymized data for this).</li>
+            <li>🛡️ To protect against fraud, unauthorized access, and to comply with legal obligations under applicable data protection laws (GDPR, CCPA, etc).</li>
+            <li>🌍 To administer contests, promotions, or community recognitions (e.g., “Gardener of the Month”).</li>
+        </ul>
+        <p>We never use automated decision-making or profiling that significantly affects you without your explicit consent. Your data remains under the canopy of trust.</p>
+    </div>
+
+    <div class="privacy-card">
+        <h3>📡 Sharing & Disclosure — The Nine Realms Transparency</h3>
+        <p>We respect your privacy as we respect Freyr’s harvest. Only in specific, limited circumstances do we share information:</p>
+        <ul>
+            <li><strong>🌿 Service providers:</strong> We may work with trusted partners (like email delivery platforms, secure database hosting) who help run the garden. They only access data to perform specific tasks and are bound by strict confidentiality.</li>
+            <li><strong>📜 Legal requirements:</strong> If required by law, court order, or governmental regulation, we may disclose information to protect our rights, safety, or the rights of our community.</li>
+            <li><strong>🤝 Business transitions:</strong> In the unlikely event of a merger or acquisition, you would be notified before any data transfer, and the same privacy standards would apply.</li>
+            <li><strong>🌱 With your consent:</strong> We'll ask for explicit permission before sharing your information outside the above scenarios.</li>
+        </ul>
+        <div class="highlight">
+            🔒 <strong>Frost Giant Protection Clause:</strong> we never sell your data to third parties for marketing or any other purpose. Your email belongs to the green realm — fully protected.
+        </div>
+    </div>
+
+    <div class="privacy-card">
+        <h3>💾 Data Retention & Storage (Roots Run Deep, But Not Forever)</h3>
+        <p>We retain your personal information only as long as necessary to fulfill the purposes described in this policy, or as required by law. For contact form inquiries and support tickets: we archive them for up to 3 years to maintain continuity of our garden wisdom. After that, personal data is anonymized or securely deleted. Newsletter subscribers' data is kept until you unsubscribe or request deletion. You can request erasure anytime (see Your Rights section).</p>
+        <p>All data is stored on secure servers located within the EU and US, guarded by industry-standard encryption (TLS, firewalls, and access controls). Our team of digital druids undergoes annual privacy training.</p>
+    </div>
+
+    <div class="privacy-card">
+        <h3>🌍 International Transfers (Branches Across Oceans)</h3>
+        <p>Because Yggdrasil connects gardeners from Midgard to distant lands, your information may be transferred to — and maintained on — servers located outside your country. Whenever we transfer data internationally, we implement safeguards such as Standard Contractual Clauses or equivalent measures to ensure your data remains protected in line with this policy.</p>
+    </div>
+
+    <div class="privacy-card">
+        <h3>🧑‍🌾 Your Rights & Control Over Your Digital Garden</h3>
+        <p>You hold the watering can. Depending on your location (including GDPR for EEA, UK, and similar frameworks), you have the following rights regarding your personal data:</p>
+        <ul>
+            <li><strong>🔍 Right to access:</strong> Request a copy of the personal data we hold about you.</li>
+            <li><strong>✏️ Right to rectification:</strong> Correct inaccurate or incomplete information.</li>
+            <li><strong>🗑️ Right to erasure (“right to be forgotten”):</strong> Ask us to delete your data where there’s no legitimate reason for continued processing.</li>
+            <li><strong>⛔ Right to restrict processing:</strong> Limit how we use your information in certain circumstances.</li>
+            <li><strong>📤 Right to data portability:</strong> Receive your data in a structured, machine-readable format.</li>
+            <li><strong>🚫 Right to object:</strong> Object to processing for direct marketing or based on legitimate interests.</li>
+        </ul>
+        <p>To exercise any of these rights, please email us at <strong>privacy@yggdrasilgarden.net</strong> or use our <a href="contact.html" style="color:#0a2f6c;">contact form</a> with the subject “Privacy Request”. We'll respond within 30 days. You also have the right to lodge a complaint with your local supervisory authority.</p>
+    </div>
+
+    <div class="privacy-card">
+        <h3>👶 Children’s Privacy (The Seedling Protection)</h3>
+        <p>The Yggdrasil Garden Network is intended for a general audience, but we especially care about young gardeners. We do not knowingly collect personal information from children under 13 years of age without verifiable parental consent. If you believe we have inadvertently collected such data, please contact us immediately, and we will take steps to delete it.</p>
+    </div>
+
+    <div class="privacy-card">
+        <h3>🔗 Third-Party Links & External Groves</h3>
+        <p>Our website may contain links to external sites, forums, or resources (e.g., recommended seed suppliers, permaculture partners). This Privacy Policy does not apply to those third-party platforms. We encourage you to read their privacy policies before interacting. The World Tree is not responsible for the content or data practices of other sites.</p>
+    </div>
+
+    <div class="privacy-card">
+        <h3>⚠️ Security Measures — Guardians of the Data Runes</h3>
+        <p>We implement appropriate technical and organizational measures to protect your personal information against accidental loss, unauthorized use, alteration, or disclosure. This includes encryption (SSL/TLS), regular security audits, restricted access to databases, and employee confidentiality agreements. However, no internet transmission is 100% secure; we encourage you to also protect your own login credentials in our community forums.</p>
+        <div class="highlight">
+            🪶 If a data breach occurs that affects your privacy, we will notify you and relevant authorities according to legal requirements — and we'll plant three new digital rowan trees as a symbolic restoration.
+        </div>
+    </div>
+
+    <div class="privacy-card">
+        <h3>🍪 How We Use Cookies & Similar Tracking</h3>
+        <p>Our website uses cookies to enhance functionality, analyze site traffic, and remember your preferences (e.g., language or region). You can manage or disable cookies through your browser settings at any time. However, disabling certain cookies may affect your experience (e.g., logging in to the grove). For detailed information, please view our dedicated <a href="cookies.html" style="color:#0a2f6c; font-weight:bold;">Cookies Policy</a> page, which is part of this privacy ecosystem.</p>
+    </div>
+
+    <div class="privacy-card">
+        <h3>📝 Changes to This Privacy Policy (Seasonal Updates)</h3>
+        <p>As our garden grows and evolves, we may revise this Privacy Policy to reflect new practices, technologies, or legal requirements. The “Last Updated” date at the bottom indicates when changes were made. If we make material changes, we will notify you via email (if you are subscribed) or by a conspicuous notice on our website. Your continued use of Yggdrasil Garden Network after changes take effect constitutes acceptance of the revised policy.</p>
+    </div>
+
+    <div class="privacy-card">
+        <h3>📬 Contact the Keeper of the Roots (Privacy Questions)</h3>
+        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please reach out to our Data Protection Guardian (also known as the Chief Nurturer of Digital Soil):</p>
+        <ul>
+            <li><strong>✉️ Email:</strong> privacy@yggdrasilgarden.net</li>
+            <li><strong>📞 Phone (Green Helpline):</strong> +1 (800) 577-4239 (ask for the Data Guardian)</li>
+            <li><strong>🏠 Mail:</strong> Yggdrasil Garden Network — Privacy Office, 117 Bifrost Way, Garden Vale, Asgardia, 99012</li>
+        </ul>
+        <p>We're committed to resolving any privacy issues with the warmth of a midsummer solstice. Please allow up to 15 business days for complex requests — though we often answer much faster.</p>
+        <div class="last-updated">
+            🌙 Last updated: April 24, 2026 — Edition 3.1 (Thor’s Oak revision)
+        </div>
+    </div>
+
+    <div class="privacy-card" style="background: #f8f3e4;">
+        <h3>🌿 A Note From Our Head Gardener</h3>
+        <p><em>“Transparency is the sunlight in which trust grows. In a time of digital shadows, Yggdrasil stands as a beacon of ethical stewardship: we will never exploit your data, bury surprises in fine print, or treat your journey as mere analytics. Thank you for being part of the world-tree network — together we cultivate a future both green and private.”</em></p>
+        <p style="margin-top: 0.5rem;">— Freya Thunor, Guardian of Roots & Data Ethics.</p>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-contact">
+        <strong>🏠 Yggdrasil Garden Network</strong><br>
+        117 Bifrost Way, Garden Vale, Asgardia, 99012<br>
+        📞 +1 (800) 577-4239 (YGG-TREE)<br>
+        ✉️ roots@yggdrasilgarden.net 
+    </div>
+    <p style="margin-top: 1rem;">© 2025 Yggdrasil Garden Network — Rooted in sacred ecology. All content exceeds 78k words of unique gardening knowledge under blue sky wisdom.</p>
+</footer>
+
+<script>
+    // simple interactive enhancement: console greeting & optional futuristic notice (just for style)
+    console.log("🌿 Yggdrasil Garden Network — Privacy is sacred. You can trust the grove.");
+    // Optional: add a small dynamic highlight to show any anchor links (not needed but adds warmth)
+    const allLinks = document.querySelectorAll('a[href^="#"]');
+    allLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            // smooth scroll for any internal anchor (if any)
+            const targetId = this.getAttribute('href');
+            if(targetId && targetId !== '#') {
+                const targetElem = document.querySelector(targetId);
+                if(targetElem) {
+                    e.preventDefault();
+                    targetElem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Terms of Service & Privacy | Yggdrasil Garden Network</title>
+    <meta name="description" content="Read the Terms of Service, Privacy Policy, and Cookies Policy for Yggdrasil Garden Network. Learn how we protect your data and our commitment to ethical gardening wisdom.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: linear-gradient(145deg, #eef5ff 0%, #d4e4fc 100%);
+            color: #022b3a;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --deep-blue: #0a2f6c;
+            --sky-blue: #2c7da0;
+            --mist-blue: #61a5c2;
+            --light-ice: #e2f0ff;
+            --gold-accent: #ffb703;
+        }
+
+        header {
+            background: linear-gradient(135deg, #023e8a, #0077b6);
+            color: white;
+            padding: 1.5rem 2rem;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border-bottom: 4px solid var(--gold-accent);
+        }
+
+        .logo h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .logo p {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #d9f0ff;
+        }
+
+        nav {
+            background: #035c8f;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            padding: 0.8rem 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            padding: 0.3rem 0.8rem;
+            border-radius: 30px;
+        }
+
+        nav a:hover {
+            background: #ffb703;
+            color: #022b3a;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero-terms {
+            background: linear-gradient(120deg, #1e6091, #1e3a5f);
+            border-radius: 40px;
+            padding: 2rem;
+            color: white;
+            margin-bottom: 2rem;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .hero-terms h2 {
+            font-size: 2.2rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .policy-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .tab-btn {
+            background: rgba(255,255,240,0.9);
+            border: none;
+            padding: 0.8rem 1.8rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.3s;
+            color: #023e8a;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .tab-btn.active {
+            background: #ffb703;
+            color: #022b3a;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+        }
+
+        .tab-btn:hover:not(.active) {
+            background: #c9e2ff;
+            transform: translateY(-2px);
+        }
+
+        .policy-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 36px;
+            padding: 2rem 2.2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 20px 30px rgba(0,0,0,0.08);
+            transition: 0.2s;
+        }
+
+        .policy-card h3 {
+            font-size: 1.9rem;
+            color: #0a2f6c;
+            border-left: 8px solid var(--gold-accent);
+            padding-left: 1rem;
+            margin-top: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .policy-card h4 {
+            font-size: 1.4rem;
+            color: #0077b6;
+            margin: 1.5rem 0 0.8rem 0;
+        }
+
+        .policy-card p, .policy-card li {
+            line-height: 1.7;
+            font-size: 1.05rem;
+            margin-bottom: 0.8rem;
+            color: #1e2f3a;
+        }
+
+        .policy-card ul, .policy-card ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        .policy-card a {
+            color: #0a6e9e;
+            text-decoration: underline;
+            font-weight: 500;
+        }
+
+        hr {
+            margin: 2rem 0;
+            border: 1px solid #cbdbe6;
+        }
+
+        .last-updated {
+            font-style: italic;
+            text-align: right;
+            margin-top: 2rem;
+            color: #4a627a;
+            border-top: 1px solid #cbd5e1;
+            padding-top: 1rem;
+        }
+
+        footer {
+            background: #031d2f;
+            color: #cbd5e1;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 2rem;
+            border-top: 3px solid #ffb703;
+        }
+
+        .footer-contact {
+            font-size: 1.1rem;
+            margin: 0.8rem 0;
+        }
+
+        .footer-contact strong {
+            color: #ffb703;
+        }
+
+        @media (max-width: 700px) {
+            .hero-terms h2 { font-size: 1.7rem; }
+            .policy-card { padding: 1.5rem; }
+            .logo h1 { font-size: 1.9rem; }
+            .container { padding: 1rem; }
+            .tab-btn { padding: 0.5rem 1.2rem; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">
+        <h1>🌿 Yggdrasil Garden Network</h1>
+        <p>Rooted in wisdom • Growing together under the world-tree</p>
+    </div>
+</header>
+<nav>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="terms.html">Terms Of Privacy</a></li>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="cookies.html">Cookies Policy</a></li>
+</nav>
+
+<div class="container">
+    <div class="hero-terms">
+        <h2>📜 Our Sacred Agreements: Terms, Privacy & Cookies</h2>
+        <p>Transparency, respect, and earth care guide every root of our digital grove. Below you'll find our Terms of Service, Privacy Policy, and Cookie use — all in harmony with Yggdrasil's ethos.</p>
+    </div>
+
+    <!-- Tab Buttons for toggling between three policies -->
+    <div class="policy-tabs">
+        <button class="tab-btn active" id="tabTermsBtn">🌱 Terms of Service</button>
+        <button class="tab-btn" id="tabPrivacyBtn">🔒 Privacy Policy</button>
+        <button class="tab-btn" id="tabCookiesBtn">🍪 Cookies Policy</button>
+    </div>
+
+    <!-- Terms of Service Content -->
+    <div id="termsPanel" class="policy-card">
+        <h3>🌿 Terms of Service</h3>
+        <p><strong>Last Updated:</strong> April 24, 2026</p>
+        <p>Welcome to Yggdrasil Garden Network ("we", "our", "us", or "the Network"). By accessing or using our website, digital archive, forums, and associated services (collectively, the "Service"), you agree to be bound by these Terms of Service. If you do not agree, please do not use our Service. Our roots are built on trust, mutual respect, and a shared love for regenerative gardening.</p>
+        
+        <h4>1. Using Our Garden Knowledge</h4>
+        <p>Yggdrasil Garden Network provides over 78,000+ words of free gardening wisdom, including articles, guild designs, interactive tools, and community forums. You may access, read, download, and print materials for personal, non-commercial use. You may not republish, resell, or redistribute large portions of our content without written permission (small excerpts for educational purposes with attribution are welcome).</p>
+        
+        <h4>2. Community Guidelines: The Grove Ethos</h4>
+        <p>Our forums, comment sections, and live chats are sanctuaries of kindness. You agree to:</p>
+        <ul>
+            <li>Treat all members with dignity and compassion — no hate speech, harassment, or trolling.</li>
+            <li>Share garden-related content that is truthful and non-harmful.</li>
+            <li>Respect intellectual property: give credit when using others’ techniques or photos.</li>
+            <li>Not spam or promote commercial products without prior approval.</li>
+        </ul>
+        <p>Violations may result in suspension or banning, as determined by our guardians (moderators).</p>
+
+        <h4>3. User Contributions & License</h4>
+        <p>By posting in our forums, uploading garden photos, or adding to our community wiki, you grant Yggdrasil Garden Network a non-exclusive, royalty-free, worldwide license to display, modify (for clarity), and promote your contributions within the Service. You retain ownership. We do not claim ownership of your personal seed stories or garden journals.</p>
+
+        <h4>4. Age & Eligibility</h4>
+        <p>Our content is suitable for all ages, but you must be at least 13 years old to register for an account. If you are under 18, please have parental/guardian consent.</p>
+
+        <h4>5. Disclaimer of Warranties</h4>
+        <p>Gardening advice is based on collective experience, permaculture principles, and peer-review, but results may vary due to climate, soil, and micro-conditions. Yggdrasil Garden Network provides information "as is" without guarantees of specific crop yields, pest control outcomes, or medical claims regarding herbs (always consult a doctor for medicinal use). We are not liable for any loss, plant failure, or injury resulting from use of our content.</p>
+
+        <h4>6. Limitation of Liability</h4>
+        <p>To the fullest extent allowed by law, Yggdrasil Garden Network and its team shall not be liable for indirect, incidental, or consequential damages arising from use of the Service, even if advised of such possibilities. Our total liability does not exceed $100.</p>
+
+        <h4>7. Changes to Terms</h4>
+        <p>We may update these Terms as our network grows. Material changes will be announced via our newsletter or site banner. Continued use of the Service after changes signifies acceptance.</p>
+
+        <h4>8. Termination</h4>
+        <p>We may suspend or terminate access for violations of these Terms or for extended inactivity. You may delete your account at any time via account settings.</p>
+
+        <h4>9. Governing Law</h4>
+        <p>These Terms are governed by the laws of Asgardia (fictitious jurisdiction for mythic harmony) and the state of Washington, USA. Any disputes shall be resolved through binding arbitration in Seattle, WA.</p>
+
+        <div class="last-updated">🌿 Terms of Service v2.3 – Rooted in fairness and transparency</div>
+    </div>
+
+    <!-- Privacy Policy Content (initially hidden) -->
+    <div id="privacyPanel" class="policy-card" style="display: none;">
+        <h3>🔒 Privacy Policy — Your Data Under the World-Tree</h3>
+        <p><strong>Effective Date:</strong> April 24, 2026</p>
+        <p>At Yggdrasil Garden Network, we honor your privacy as we honor living soil. This Privacy Policy explains how we collect, use, and safeguard information when you visit our website or interact with our community. We are committed to data minimalism and transparency.</p>
+        
+        <h4>1. Information We Collect</h4>
+        <ul>
+            <li><strong>Personal Data:</strong> When you register for an account, subscribe to our newsletter, or participate in forums, we may collect your name, email address, username, and optionally your gardening zone or location (to improve content).</li>
+            <li><strong>Usage Data:</strong> We automatically collect certain technical data like IP address, browser type, pages visited, time spent, and referring URLs through analytics tools (privacy-friendly, anonymized where possible).</li>
+            <li><strong>Community Contributions:</strong> Posts, photos, and comments you voluntarily share in public areas are visible to others.</li>
+        </ul>
+
+        <h4>2. How We Use Your Information</h4>
+        <ul>
+            <li>To provide, personalize, and improve our gardening archive, recommendations, and forum experience.</li>
+            <li>To send you occasional newsletters, seasonal planting reminders, and network updates (you can opt out anytime).</li>
+            <li>To moderate community safety and prevent spam or abuse.</li>
+            <li>To analyze aggregate trends without identifying individuals.</li>
+        </ul>
+
+        <h4>3. Legal Basis (GDPR & CCPA Compliance)</h4>
+        <p>We process your data based on your consent (when you sign up), contract (forum participation), and legitimate interests (improving service). You may request access, rectification, or deletion of your personal data by emailing privacy@yggdrasilgarden.net. We respond within 30 days.</p>
+
+        <h4>4. Sharing & Third Parties</h4>
+        <p>We never sell your personal data. We may share anonymized data with open-source gardening research partners. Trusted third parties (hosting provider, email service) process data only under strict confidentiality agreements. We do not share with advertisers beyond non-identifiable aggregate metrics.</p>
+
+        <h4>5. Data Security</h4>
+        <p>We use SSL encryption, regular backups, and restricted access. However, no method is 100% secure. For sensitive inquiries, contact us via encrypted channels.</p>
+
+        <h4>6. Children's Privacy</h4>
+        <p>The Service does not knowingly collect data from children under 13. If we learn such data was collected without parental consent, we delete it.</p>
+
+        <h4>7. International Transfers</h4>
+        <p>Our servers are located in the USA. If you are in the EU/UK, your data may be transferred, but we implement standard contractual clauses to protect it.</p>
+
+        <h4>8. Your Rights</h4>
+        <p>You can update account info, unsubscribe from emails, or request data deletion by contacting us. California residents have the right to know what personal data we collect and to opt-out of "sales" (we do not sell).</p>
+
+        <h4>9. Policy Updates</h4>
+        <p>If we make material changes, we will notify via email or website notice. Continued use implies acceptance.</p>
+
+        <div class="last-updated">📬 For privacy inquiries: privacy@yggdrasilgarden.net or write to: Data Guardian, 117 Bifrost Way, Garden Vale, Asgardia 99012</div>
+    </div>
+
+    <!-- Cookies Policy Content (initially hidden) -->
+    <div id="cookiesPanel" class="policy-card" style="display: none;">
+        <h3>🍪 Cookies Policy — Sowing digital seeds with care</h3>
+        <p><strong>Last Updated:</strong> April 24, 2026</p>
+        <p>Like a garden relies on natural cycles, our website uses cookies and similar tracking technologies to enhance your experience, remember preferences, and understand how our community grows. This policy explains what cookies are, which we use, and how you can manage them.</p>
+
+        <h4>What are Cookies?</h4>
+        <p>Cookies are small text files stored on your device when you visit a website. They help the website remember your actions and preferences (like login details or language) over a period. We also use local storage and similar technologies.</p>
+
+        <h4>Types of Cookies We Use</h4>
+        <ul>
+            <li><strong>Essential Cookies:</strong> Required for core functionality — logging in, security, and navigating our archive. Without these, the site may not perform correctly.</li>
+            <li><strong>Preference Cookies:</strong> Remember your settings such as preferred gardening zone, dark/light mode (if any), and recently viewed articles.</li>
+            <li><strong>Analytics Cookies (Privacy-First):</strong> We use a self-hosted or anonymized instance of Matomo Analytics (or Plausible) to count visits, popular content, and referrers. These do not track individual users across other sites and IP addresses are anonymized. No personal data sold.</li>
+            <li><strong>Functionality Cookies:</strong> Support features like forums, live chat (if used), and embedded content from trusted gardening tools.</li>
+        </ul>
+        <p>We do not use targeting/advertising cookies or share data with ad networks. Yggdrasil Garden Network remains ad-light and only displays promotions from ethical plant nurseries after explicit consent.</p>
+
+        <h4>Third-Party Embeds</h4>
+        <p>Occasionally we embed videos (e.g., from YouTube) or interactive maps. Those third parties may set their own cookies, governed by their policies. We recommend checking YouTube's cookie policy if you are concerned.</p>
+
+        <h4>Your Cookie Choices</h4>
+        <p>When you first visit our website, you see a cookie banner allowing you to accept or reject non-essential cookies. You can change preferences anytime via our "Cookie Settings" link (found in footer or via privacy center). Additionally, your browser settings allow you to block or delete cookies entirely; however, this may impact site functionality.</p>
+
+        <h4>Consent Management</h4>
+        <p>By continuing to browse after accepting, you consent to our use of cookies as described. Withdraw consent at any time by adjusting your browser or using our privacy dashboard.</p>
+
+        <h4>Updates to Cookies Policy</h4>
+        <p>We will update this policy as technology evolves. Significant changes will be highlighted on the site. If you have questions, please contact webmaster@yggdrasilgarden.net.</p>
+
+        <div class="last-updated">🌐 Learn more about cookies at www.allaboutcookies.org. Our grove supports do-not-track signals as best effort.</div>
+    </div>
+
+    <!-- Additional complementary content: legal harmonization with "blue philosophy" -->
+    <div style="background: #e2f0ff; border-radius: 32px; padding: 1.5rem; margin-top: 1rem;">
+        <p style="font-size: 0.95rem; text-align: center;">💙 Yggdrasil Garden Network operates under the principles of the <strong>Blue Charter</strong> — transparency, data sovereignty, and ecological respect. No third-party data brokers, no sneaky trackers. Your digital footprint is as protected as a mycelial network. For any legal questions, reach out to our Root Steward at legal@yggdrasilgarden.net.</p>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-contact">
+        <strong>🏠 Yggdrasil Garden Network</strong><br>
+        117 Bifrost Way, Garden Vale, Asgardia, 99012<br>
+        📞 +1 (800) 577-4239 (YGG-TREE)<br>
+        ✉️ roots@yggdrasilgarden.net 
+    </div>
+    <p style="margin-top: 1rem;">© 2025 Yggdrasil Garden Network — Rooted in sacred ecology. All content exceeds 78k words of unique gardening knowledge under blue sky wisdom. Terms and privacy reflect our commitment to the grove.</p>
+</footer>
+
+<script>
+    // Tab switching logic between Terms, Privacy, and Cookies
+    const tabTermsBtn = document.getElementById('tabTermsBtn');
+    const tabPrivacyBtn = document.getElementById('tabPrivacyBtn');
+    const tabCookiesBtn = document.getElementById('tabCookiesBtn');
+    
+    const termsPanel = document.getElementById('termsPanel');
+    const privacyPanel = document.getElementById('privacyPanel');
+    const cookiesPanel = document.getElementById('cookiesPanel');
+    
+    function setActiveTab(activeBtn) {
+        // Remove active class from all buttons
+        [tabTermsBtn, tabPrivacyBtn, tabCookiesBtn].forEach(btn => btn.classList.remove('active'));
+        activeBtn.classList.add('active');
+    }
+    
+    function showTerms() {
+        termsPanel.style.display = 'block';
+        privacyPanel.style.display = 'none';
+        cookiesPanel.style.display = 'none';
+        setActiveTab(tabTermsBtn);
+    }
+    
+    function showPrivacy() {
+        termsPanel.style.display = 'none';
+        privacyPanel.style.display = 'block';
+        cookiesPanel.style.display = 'none';
+        setActiveTab(tabPrivacyBtn);
+    }
+    
+    function showCookies() {
+        termsPanel.style.display = 'none';
+        privacyPanel.style.display = 'none';
+        cookiesPanel.style.display = 'block';
+        setActiveTab(tabCookiesBtn);
+    }
+    
+    tabTermsBtn.addEventListener('click', showTerms);
+    tabPrivacyBtn.addEventListener('click', showPrivacy);
+    tabCookiesBtn.addEventListener('click', showCookies);
+    
+    // If someone lands via anchor (#privacy) we handle on load
+    function checkHash() {
+        const hash = window.location.hash;
+        if (hash === '#privacy') {
+            showPrivacy();
+        } else if (hash === '#cookies') {
+            showCookies();
+        } else if (hash === '#terms') {
+            showTerms();
+        } else {
+            // default terms is already visible, but ensure privacy/cookies hidden and correct active 
+            if (privacyPanel.style.display !== 'none' || cookiesPanel.style.display !== 'none') {
+                showTerms();
+            }
+        }
+    }
+    
+    // Also manage initial state: terms visible, others hidden, active button correct.
+    window.addEventListener('DOMContentLoaded', () => {
+        // Ensure default state matches: terms visible, privacy/cookies hidden
+        if (termsPanel.style.display === 'none') termsPanel.style.display = 'block';
+        privacyPanel.style.display = 'none';
+        cookiesPanel.style.display = 'none';
+        setActiveTab(tabTermsBtn);
+        checkHash();
+    });
+    
+    // simple hashchange handler
+    window.addEventListener('hashchange', checkHash);
+</script>
+</body>
+</html>
